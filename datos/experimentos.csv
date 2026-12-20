@@ -1,0 +1,9 @@
+id,modelo,conjunto,accuracy,duracion_s
+101,logistica,texto,0.84,18
+102,bosque,texto,0.90,45
+103,bosque,imagen,0.88,60
+104,logistica,imagen,0.81,20
+105,bosque,texto,0.92,50
+106,logistica,texto,0.85,19
+107,logistica,imagen,,21
+108,bosque,imagen,0.89,55
